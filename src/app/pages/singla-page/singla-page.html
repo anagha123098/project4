@@ -1,0 +1,20 @@
+<div class="single-product-container">
+  <div class="product-image">
+    <img [src]="product.images[0]" alt="{{ product.title }}">
+  </div>
+
+  <div class="product-details">
+    <h2>{{ product.title }}</h2>
+    <p class="category"><strong>Category:</strong> {{ product.category }}</p>
+    <p class="brand"><strong>Brand:</strong> {{ product.brand }}</p>
+    <p class="description">{{ product.description }}</p>
+    <p class="price"><strong>Price:</strong> ₹{{ product.price | number:'1.0-0' }}</p>
+    <p class="discount"><strong>Discount:</strong> {{ product.discountPercentage }}%</p>
+    <p class="rating"><strong>Rating:</strong> {{ product.rating }} / 5</p>
+    <p class="stock"><strong>In Stock:</strong> {{ product.stock }} items</p>
+
+    
+
+    <button routerLink="/product" class="btn">Back to Products</button>
+  </div>
+</div>

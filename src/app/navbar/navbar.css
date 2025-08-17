@@ -1,0 +1,40 @@
+/* Make navbar background color */
+.navbar {
+  background-color: #343a40 !important; /* dark gray */
+}
+
+/* Brand text */
+.navbar-brand {
+  font-weight: bold;
+  color: #fff !important;
+}
+
+/* Links */
+.nav-link {
+  color: #ddd !important;
+  transition: color 0.3s ease;
+}
+
+/* Active link highlight */
+.nav-link.active {
+  color: #ff9800 !important; /* orange */
+  font-weight: bold;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* Optional: Add spacing between menu items */
+.nav-item {
+  margin-right: 10px;
+}
+
+/* Make toggler button white */
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+.navbar-toggler-icon {
+  filter: invert(1);
+}

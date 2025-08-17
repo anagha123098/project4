@@ -1,0 +1,28 @@
+.product-section {
+  background-image: url('/assets/product.avif'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+
+.product-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 0;
+  border-radius: 10px;
+}
+
+.product-section .container,
+.product-section .row {
+  position: relative;
+  z-index: 1; 
+}

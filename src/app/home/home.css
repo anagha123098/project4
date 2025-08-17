@@ -1,0 +1,49 @@
+/* ---------------- Hero Carousel ---------------- */
+#heroCarousel .carousel-item img {
+  height: 750px;         
+  object-fit: cover;     
+}
+
+#heroCarousel .carousel-caption h1 {
+  font-size: 4.0rem;
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+#heroCarousel .carousel-caption p {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* ---------------- About Section ---------------- */
+.about h2 {
+  font-weight: 800;
+  font-size: 2.5rem;
+}
+
+.about p {
+  font-size: 1.4rem;
+  color: #555;
+}
+
+/* ---------------- Features Section ---------------- */
+.features .feature-box img {
+  width: 250px;        
+  height: 150px;
+  object-fit: contain;
+   margin-bottom: 15px;
+}
+
+.features .feature-box h5 {
+  font-weight: 800;    
+  font-size: 1.4rem;  
+  margin-top: 10px;
+  color: #333;
+}
+
+.features .feature-box p {
+  color: #555;
+  font-size: 1.1rem;   
+  margin-top: 5px;
+}
